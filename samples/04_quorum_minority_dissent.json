@@ -1,0 +1,80 @@
+{
+  "name": "04_quorum_minority_dissent",
+  "description": "Quorum mode: 2 of 3 groups reach min_support while 1 group refutes below min_refute -> Verified, and the dissent stays in the evidence record.",
+  "expect": {
+    "status": "Verified",
+    "reason_contains": "support threshold met",
+    "support_met": true,
+    "refute_met": false,
+    "refuting_groups": ["gamma-press"]
+  },
+  "policy": {
+    "version": "1.0.0",
+    "mode": "quorum",
+    "min_support": 2,
+    "min_refute": 2,
+    "max_attempts": 4,
+    "require_group_coverage": true,
+    "sources": [
+      {
+        "source_id": "alpha_handbook",
+        "host": "alpha.example.org",
+        "group": "alpha-press",
+        "authoritative": true,
+        "reference_url": "https://alpha.example.org/handbook.txt"
+      },
+      {
+        "source_id": "beta_register",
+        "host": "beta.example.org",
+        "group": "beta-press",
+        "authoritative": true,
+        "reference_url": "https://beta.example.org/register.txt"
+      },
+      {
+        "source_id": "gamma_bulletin",
+        "host": "gamma.example.org",
+        "group": "gamma-press",
+        "authoritative": true,
+        "reference_url": "https://gamma.example.org/bulletin.txt"
+      }
+    ]
+  },
+  "subclaims": [
+    {
+      "source_id": "alpha_handbook",
+      "source_url": "https://alpha.example.org/handbook.txt",
+      "claim": "The handbook lists a March revision."
+    },
+    {
+      "source_id": "beta_register",
+      "source_url": "https://beta.example.org/register.txt",
+      "claim": "The register records a March revision."
+    },
+    {
+      "source_id": "gamma_bulletin",
+      "source_url": "https://gamma.example.org/bulletin.txt",
+      "claim": "The bulletin reports a March revision."
+    }
+  ],
+  "observed_at": "2026-02-14T09:30:00Z",
+  "metadata": {"category": "quorum-drill", "reviewer": "qa-04"},
+  "documents": {
+    "https://alpha.example.org/handbook.txt": {
+      "status": 200,
+      "body": "Alpha operating handbook, revision 4. All revisions are dated March."
+    },
+    "https://beta.example.org/register.txt": {
+      "status": 200,
+      "body": "Beta public register, entry 118. Dated March, sealed and filed."
+    },
+    "https://gamma.example.org/bulletin.txt": {
+      "status": 200,
+      "body": "Gamma weekly bulletin. The March revision is not acknowledged here."
+    }
+  },
+  "classify": {
+    "handbook lists": "supports",
+    "register records": "supports",
+    "bulletin reports": "contradicts"
+  }
+}

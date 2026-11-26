@@ -1,0 +1,53 @@
+{
+  "network": {
+    "name": "Studionet",
+    "chain_id": 61999,
+    "chain_id_hex": "0xf22f",
+    "studio": "https://studio.genlayer.com",
+    "explorer": "https://explorer-studio.genlayer.com",
+    "api": "https://studio.genlayer.com/api"
+  },
+  "submission_scope": [
+    "contracts/source_ledger.py",
+    "policy.json"
+  ],
+  "source_file": "contracts/source_ledger.py",
+  "source_sha256": "db1e103765b00d7a6530442c41e6a54e35421b0e2d7546ae8f73430e88f20f75",
+  "source_lines": 640,
+  "policy_file": "policy.json",
+  "policy_sha256": "4fc776460fd918c3207d1190d658949acb9cee80fe6ab57e8376a7f506c07320",
+  "deployments": [
+    {
+      "id": "studionet-sourceledger-01",
+      "name": "SourceLedger",
+      "address": "0x2e090fa3397560cB24eC8d91F2FB278bF15eEcdd",
+      "explorer_url": "https://explorer-studio.genlayer.com/address/0x2e090fa3397560cB24eC8d91F2FB278bF15eEcdd",
+      "studio_url": "https://studio.genlayer.com/?import-contract=0x2e090fa3397560cB24eC8d91F2FB278bF15eEcdd",
+      "status": "deployed",
+      "contract_file": "contracts/source_ledger.py",
+      "source_sha256": "db1e103765b00d7a6530442c41e6a54e35421b0e2d7546ae8f73430e88f20f75",
+      "constructor": {
+        "policy_json": "policy.json"
+      },
+      "deployment_tx": null,
+      "deployed_at": null,
+      "last_verified_call": null,
+      "notes": "Address supplied in the deployment hand-off. Fill deployment_tx and deployed_at from the Explorer when they are available."
+    },
+    {
+      "id": "studionet-sourceledger-02",
+      "name": "SourceLedger (second deployment)",
+      "address": null,
+      "explorer_url": null,
+      "studio_url": null,
+      "status": "address-not-supplied",
+      "contract_file": "contracts/source_ledger.py",
+      "source_sha256": null,
+      "constructor": null,
+      "deployment_tx": null,
+      "deployed_at": null,
+      "last_verified_call": null,
+      "notes": "The second contract was reported as deployed but its address was not included in the hand-off. Do not publish this file with address: null — paste the address from the Explorer into address, explorer_url and studio_url."
+    }
+  ]
+}

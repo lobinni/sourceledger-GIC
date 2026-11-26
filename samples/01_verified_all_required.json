@@ -1,0 +1,61 @@
+{
+  "name": "01_verified_all_required",
+  "description": "Two independent sources, both subclaims supported by their designated documents -> Verified.",
+  "expect": {
+    "status": "Verified",
+    "reason_contains": "group coverage met",
+    "support_met": true
+  },
+  "policy": {
+    "version": "1.0.0",
+    "mode": "all_required",
+    "min_support": 2,
+    "min_refute": 2,
+    "max_attempts": 4,
+    "require_group_coverage": true,
+    "sources": [
+      {
+        "source_id": "alpha_handbook",
+        "host": "alpha.example.org",
+        "group": "alpha-press",
+        "authoritative": true,
+        "reference_url": "https://alpha.example.org/handbook.txt"
+      },
+      {
+        "source_id": "beta_register",
+        "host": "beta.example.org",
+        "group": "beta-press",
+        "authoritative": true,
+        "reference_url": "https://beta.example.org/register.txt"
+      }
+    ]
+  },
+  "subclaims": [
+    {
+      "source_id": "alpha_handbook",
+      "source_url": "https://alpha.example.org/handbook.txt",
+      "claim": "The handbook lists a March revision."
+    },
+    {
+      "source_id": "beta_register",
+      "source_url": "https://beta.example.org/register.txt",
+      "claim": "The register records a March revision."
+    }
+  ],
+  "observed_at": "2026-02-14T09:30:00Z",
+  "metadata": {"category": "release-audit", "reviewer": "qa-01"},
+  "documents": {
+    "https://alpha.example.org/handbook.txt": {
+      "status": 200,
+      "body": "Alpha operating handbook, revision 4. All revisions are dated March."
+    },
+    "https://beta.example.org/register.txt": {
+      "status": 200,
+      "body": "Beta public register, entry 118. Dated March, sealed and filed."
+    }
+  },
+  "classify": {
+    "handbook lists": "supports",
+    "register records": "supports"
+  }
+}
