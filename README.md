@@ -5,15 +5,6 @@ It verifies claims made of multiple subclaims, binds **each subclaim to exactly 
 designated document in the policy**, records evidence, reports source-group coverage, and
 keeps an append-only verification history.
 
-> **Two folders, one submission.**
-> Everything about the Intelligent Contract — the contract itself, its policy, tests,
-> samples, docs and deployment records — lives in **[`intelligent/`](intelligent/)**.
-> Everything interface-shaped lives in **[`frontend/`](frontend/)**.
-> **The entire submission to GenLayer Studio is one file:
-> [`intelligent/contracts/source_ledger.py`](intelligent/contracts/source_ledger.py).**
-> Nothing in `frontend/` is ever submitted.
-
----
 
 ## Repository layout
 
@@ -50,7 +41,7 @@ keeps an append-only verification history.
 | 2 | SourceLedger (second) | Studionet | 61999 | *not supplied* | `address-not-supplied` |
 
 * Explorer: <https://explorer-studio.genlayer.com> · Studio: <https://studio.genlayer.com>
-* Register: [`intelligent/deployments/README.md`](intelligent/deployments/README.md)
+* Register: [`deployments/README.md`](deployments/README.md)
 * Source digest: `db1e103765b00d7a6530442c41e6a54e35421b0e2d7546ae8f73430e88f20f75`
 
 ---
@@ -109,8 +100,8 @@ Copy the contents of **`intelligent/policy.json`** into the Studio constructor i
 array, do not add transport escaping.
 
 Full procedure, including the 13-call on-chain smoke test:
-[`intelligent/docs/DEPLOYMENT.md`](intelligent/docs/DEPLOYMENT.md).
-Submission-only checklist: [`intelligent/docs/SUBMISSION.md`](intelligent/docs/SUBMISSION.md).
+[`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md).
+Submission-only checklist: [`docs/SUBMISSION.md`](docs/SUBMISSION.md).
 
 ---
 
@@ -129,13 +120,13 @@ In both modes an `inconsistent` finding always produces `Disputed` first.
 
 | Document | Contents |
 | --- | --- |
-| [`intelligent/docs/DEPLOYMENT.md`](intelligent/docs/DEPLOYMENT.md) | deploy, record, smoke-test, verify, redeploy |
-| [`intelligent/docs/SUBMISSION.md`](intelligent/docs/SUBMISSION.md) | **submit exactly one file** |
-| [`intelligent/docs/COMPARISON.md`](intelligent/docs/COMPARISON.md) | diff against the reference project |
-| [`intelligent/docs/ARCHITECTURE.md`](intelligent/docs/ARCHITECTURE.md) | design invariants and threat model |
-| [`intelligent/docs/API.md`](intelligent/docs/API.md) | complete method reference |
-| [`intelligent/docs/TESTING.md`](intelligent/docs/TESTING.md) | 110 tests + on-chain test guide |
-| [`intelligent/deployments/README.md`](intelligent/deployments/README.md) | deployment register |
+| [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) | deploy, record, smoke-test, verify, redeploy |
+| [`docs/SUBMISSION.md`](docs/SUBMISSION.md) | **submit exactly one file** |
+| [`docs/COMPARISON.md`](docs/COMPARISON.md) | diff against the reference project |
+| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | design invariants and threat model |
+| [`docs/API.md`](docs/API.md) | complete method reference |
+| [`docs/TESTING.md`](docs/TESTING.md) | 110 tests + on-chain test guide |
+| [`deployments/README.md`](deployments/README.md) | deployment register |
 
 ---
 
