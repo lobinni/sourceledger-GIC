@@ -1,9 +1,5 @@
 # SourceLedger - Intelligent Contract
 
-Everything about the GenLayer Intelligent Contract that gets submitted. There is no user
-interface in this folder: the interface lives in [`../frontend/`](../frontend/) and is
-**never** part of a submission.
-
 **Version 1.1.0 · last updated 2026-12-06 · source SHA-256 `a853530f…` · 114 tests ·
 2 deployments on Studionet** — version of record: [`VERSION`](VERSION).
 
