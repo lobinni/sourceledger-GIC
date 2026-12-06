@@ -1,4 +1,4 @@
-# intelligent/ — the SourceLedger Intelligent Contract
+# SourceLedger - Intelligent Contract
 
 Everything about the GenLayer Intelligent Contract that gets submitted. There is no user
 interface in this folder: the interface lives in [`../frontend/`](../frontend/) and is
