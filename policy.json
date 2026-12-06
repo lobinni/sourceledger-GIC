@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "mode": "all_required",
+  "min_support": 2,
+  "min_refute": 2,
+  "max_attempts": 4,
+  "require_group_coverage": true,
+  "sources": [
+    {
+      "source_id": "alpha_handbook",
+      "host": "alpha.example.org",
+      "group": "alpha-press",
+      "authoritative": true,
+      "reference_url": "https://alpha.example.org/handbook.txt"
+    },
+    {
+      "source_id": "beta_register",
+      "host": "beta.example.org",
+      "group": "beta-press",
+      "authoritative": true,
+      "reference_url": "https://beta.example.org/register.txt"
+    }
+  ]
+}

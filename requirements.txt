@@ -1,0 +1,2 @@
+# Phụ thuộc kiểm thử. Contract không có phụ thuộc ngoài GenVM runtime.
+pytest>=8.0

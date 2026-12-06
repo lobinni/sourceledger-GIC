@@ -1,0 +1,54 @@
+{
+  "network": {
+    "name": "Studionet",
+    "chain_id": 61999,
+    "chain_id_hex": "0xf22f",
+    "studio": "https://studio.genlayer.com",
+    "explorer": "https://explorer-studio.genlayer.com",
+    "api": "https://studio.genlayer.com/api"
+  },
+  "submission_scope": [
+    "contracts/source_ledger.py",
+    "policy.json"
+  ],
+  "source_file": "contracts/source_ledger.py",
+  "source_sha256": "a853530fe421d60ceae15df8fbd19cd307105c36c07a3aba1a1e9f4894fd342e",
+  "policy_file": "policy.json",
+  "policy_sha256": "4fc776460fd918c3207d1190d658949acb9cee80fe6ab57e8376a7f506c07320",
+  "deployments": [
+    {
+      "id": "studionet-sourceledger-01",
+      "name": "SourceLedger (pre-fix revision)",
+      "address": "0x2e090fa3397560cB24eC8d91F2FB278bF15eEcdd",
+      "explorer_url": "https://explorer-studio.genlayer.com/address/0x2e090fa3397560cB24eC8d91F2FB278bF15eEcdd",
+      "studio_url": "https://studio.genlayer.com/?import-contract=0x2e090fa3397560cB24eC8d91F2FB278bF15eEcdd",
+      "status": "superseded",
+      "contract_file": "contracts/source_ledger.py",
+      "source_sha256": "db1e103765b00d7a6530442c41e6a54e35421b0e2d7546ae8f73430e88f20f75",
+      "superseded_by_source_sha256": "a853530fe421d60ceae15df8fbd19cd307105c36c07a3aba1a1e9f4894fd342e",
+      "constructor": {
+        "policy_json": "policy.json"
+      },
+      "deployment_tx": null,
+      "deployed_at": null,
+      "notes": "Runs the revision predating the grounding fix: an ungrounded 'inconsistent' reply produced Disputed. Kept as history; superseded by studionet-sourceledger-02."
+    },
+    {
+      "id": "studionet-sourceledger-02",
+      "name": "SourceLedger",
+      "address": "0xB3f790A476EEf7B62E51b04f385E1d610F879A0c",
+      "explorer_url": "https://explorer-studio.genlayer.com/address/0xB3f790A476EEf7B62E51b04f385E1d610F879A0c",
+      "studio_url": "https://studio.genlayer.com/?import-contract=0xB3f790A476EEf7B62E51b04f385E1d610F879A0c",
+      "status": "deployed",
+      "contract_file": "contracts/source_ledger.py",
+      "source_sha256": "a853530fe421d60ceae15df8fbd19cd307105c36c07a3aba1a1e9f4894fd342e",
+      "source_confirmed": false,
+      "constructor": {
+        "policy_json": "policy.json"
+      },
+      "deployment_tx": null,
+      "deployed_at": null,
+      "notes": "Second deployment, reported together with the grounding fix. source_confirmed is false until the Explorer's source-verified digest is cross-checked; set it to true once confirmed and fill deployment_tx / deployed_at."
+    }
+  ]
+}
